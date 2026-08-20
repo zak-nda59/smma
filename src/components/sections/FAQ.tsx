@@ -14,7 +14,7 @@ const faqs = [
   {
     question: "Quel budget publicitaire faut-il prévoir ?",
     answer:
-      "Le budget publicitaire dépend de votre zone géographique, de vos objectifs et de la concurrence locale. Nous le définissons ensemble lors du diagnostic initial. En général, nos clients investissent entre 500 € et 2 000 € par mois en publicité Meta Ads, en plus de nos honoraires de gestion.",
+      "Le budget publicitaire dépend de votre zone géographique, de vos objectifs et de la concurrence locale. Nous le définissons ensemble lors du diagnostic initial, en fonction de votre activité.",
   },
   {
     question: "Est-ce que vous créez les publicités ?",

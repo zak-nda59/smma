@@ -13,7 +13,6 @@ export function JsonLd() {
       name: "France",
     },
     serviceType: "Acquisition de clients pour entreprises de menuiserie",
-    priceRange: "€€",
   };
 
   return (

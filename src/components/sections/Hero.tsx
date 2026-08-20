@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowDown, CheckCircle2, FileText, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/Button";
@@ -74,16 +73,28 @@ export function Hero() {
           </AnimatedSection>
 
           <AnimatedSection delay={0.2} className="relative">
-            <div className="relative aspect-[4/5] md:aspect-[5/6] lg:aspect-[4/5] rounded-2xl overflow-hidden shadow-float">
-              <Image
-                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80"
-                alt="Maison moderne avec menuiserie premium — fenêtres et porte d'entrée contemporaines"
-                fill
-                priority
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-foreground/30 via-transparent to-transparent" />
+            <div className="relative aspect-[4/5] md:aspect-[5/6] lg:aspect-[4/5] rounded-2xl border border-border bg-white p-8 md:p-10 shadow-float flex flex-col justify-between overflow-hidden">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
+              <div className="relative">
+                <p className="text-sm font-semibold uppercase tracking-wider text-accent mb-3">
+                  Acquisition locale
+                </p>
+                <h2 className="text-3xl md:text-4xl font-semibold tracking-tight text-foreground">
+                  Des campagnes qui travaillent pour votre entreprise.
+                </h2>
+              </div>
+              <div className="relative space-y-3">
+                {[
+                  "Prospects ciblés",
+                  "Demandes de devis organisées",
+                  "Optimisation continue",
+                ].map((item) => (
+                  <div key={item} className="flex items-center gap-3 p-4 rounded-xl bg-background border border-border">
+                    <CheckCircle2 size={18} className="text-accent flex-shrink-0" />
+                    <span className="text-sm font-medium text-foreground">{item}</span>
+                  </div>
+                ))}
+              </div>
             </div>
 
             {floatingCards.map((card, index) => (

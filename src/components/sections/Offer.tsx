@@ -1,4 +1,4 @@
-import { Check, Info } from "lucide-react";
+import { Check } from "lucide-react";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { Button } from "@/components/ui/Button";
 import { SectionHeading, SectionWrapper } from "@/components/ui/SectionHeading";
@@ -28,13 +28,6 @@ export function Offer() {
               <p className="text-sm font-semibold uppercase tracking-wider text-accent mb-2">
                 Mise en place & gestion
               </p>
-              <div className="flex items-baseline gap-2 mb-6">
-                <span className="text-5xl md:text-6xl font-semibold text-foreground tracking-tight">
-                  1 500 €
-                </span>
-                <span className="text-muted">/ mois</span>
-              </div>
-
               <p className="text-lg text-muted leading-relaxed mb-8">
                 Un accompagnement complet pour mettre en place et gérer vos
                 campagnes d&apos;acquisition.
@@ -52,34 +45,6 @@ export function Offer() {
                   </li>
                 ))}
               </ul>
-
-              <div className="space-y-4 p-5 rounded-xl bg-foreground/[0.03] border border-border">
-                <div className="flex items-start gap-3">
-                  <Info size={18} className="text-muted flex-shrink-0 mt-0.5" />
-                  <div>
-                    <p className="text-sm font-medium text-foreground">
-                      Budget publicitaire
-                    </p>
-                    <p className="text-sm text-muted mt-1">
-                      Défini directement avec votre entreprise. Le budget Meta
-                      Ads est séparé de nos honoraires.
-                    </p>
-                  </div>
-                </div>
-                <div className="h-px bg-border" />
-                <div className="flex items-start gap-3">
-                  <Info size={18} className="text-muted flex-shrink-0 mt-0.5" />
-                  <div>
-                    <p className="text-sm font-medium text-foreground">
-                      Commission sur les ventes
-                    </p>
-                    <p className="text-sm text-muted mt-1">
-                      10 % sur les ventes générées grâce aux prospects issus de
-                      nos campagnes.
-                    </p>
-                  </div>
-                </div>
-              </div>
 
               <div className="mt-10 text-center">
                 <Button href="#contact" size="lg" className="w-full sm:w-auto">

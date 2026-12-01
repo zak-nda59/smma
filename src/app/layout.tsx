@@ -1,29 +1,29 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Manrope } from "next/font/google";
 import "./globals.css";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE } from "@/lib/constants";
 
-const inter = Inter({
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-manrope",
   display: "swap",
 });
 
 export const metadata: Metadata = {
   title: {
-    default: `${SITE.name} — Acquisition de clients pour menuisiers`,
+    default: `${SITE.name} — Acquisition de clients pour les entreprises`,
     template: `%s | ${SITE.name}`,
   },
   description: SITE.description,
   keywords: [
-    "menuiserie",
-    "acquisition clients menuiserie",
-    "publicité menuisier",
-    "Meta Ads menuiserie",
-    "leads menuiserie",
-    "demandes de devis menuiserie",
-    "marketing menuiserie",
+    "agence acquisition",
+    "Meta Ads",
+    "publicité Facebook Instagram",
+    "génération de leads",
+    "agence marketing",
+    "acquisition clients",
+    "Upward",
   ],
   authors: [{ name: SITE.name }],
   openGraph: {
@@ -31,12 +31,12 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     url: SITE.url,
     siteName: SITE.name,
-    title: `${SITE.name} — Plus de demandes de devis pour les menuisiers`,
+    title: `${SITE.name} — Plus de clients grâce à la publicité en ligne`,
     description: SITE.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE.name} — Acquisition de clients pour menuisiers`,
+    title: `${SITE.name} — Acquisition de clients pour les entreprises`,
     description: SITE.description,
   },
   robots: {
@@ -51,7 +51,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr" className={inter.variable}>
+    <html lang="fr" className={manrope.variable}>
       <body className="font-sans">
         <JsonLd />
         {children}

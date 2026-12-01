@@ -1,14 +1,14 @@
-# MenuiScale — Site vitrine SMMA Menuiserie
+# Upward — Site vitrine SMMA
 
-Site vitrine premium pour une agence d'acquisition digitale spécialisée dans les entreprises de menuiserie.
+Site vitrine premium pour Upward, agence d'acquisition digitale.
 
 ## Stack
 
-- **Next.js 15** (App Router)
-- **TypeScript**
-- **Tailwind CSS**
-- **Lucide Icons**
-- **Framer Motion** (animations scroll)
+- Next.js 15 (App Router)
+- TypeScript
+- Tailwind CSS
+- Lucide Icons
+- Framer Motion
 
 ## Démarrage
 
@@ -23,18 +23,7 @@ Ouvrir [http://localhost:3000](http://localhost:3000)
 
 Modifiez `src/lib/constants.ts` pour :
 
-- Nom de l'agence (`SITE.name`)
+- Nom de l'agence
 - Email de contact
 - Lien Calendly
 - URL du site
-
-## Build production
-
-```bash
-npm run build
-npm start
-```
-
-## Déploiement
-
-Compatible Vercel, Netlify ou tout hébergeur Node.js.

@@ -1,15 +1,15 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Megaphone, UserCheck, FileText, Hammer } from "lucide-react";
+import { Megaphone, UserCheck, FileText, Briefcase } from "lucide-react";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { SectionHeading, SectionWrapper } from "@/components/ui/SectionHeading";
 
 const steps = [
   { icon: Megaphone, label: "Publicité", sublabel: "Campagnes Meta Ads ciblées" },
-  { icon: UserCheck, label: "Prospect intéressé", sublabel: "Propriétaire avec un projet" },
-  { icon: FileText, label: "Demande de devis", sublabel: "Contact direct avec vous" },
-  { icon: Hammer, label: "Chantier", sublabel: "Nouvelle opportunité commerciale" },
+  { icon: UserCheck, label: "Prospect intéressé", sublabel: "Une personne avec un besoin réel" },
+  { icon: FileText, label: "Demande", sublabel: "Contact direct avec vous" },
+  { icon: Briefcase, label: "Client", sublabel: "Nouvelle opportunité commerciale" },
 ];
 
 export function Solution() {
@@ -17,8 +17,9 @@ export function Solution() {
     <SectionWrapper>
       <AnimatedSection>
         <SectionHeading
-          title="Nous transformons votre savoir-faire en système d'acquisition."
-          subtitle="Nous mettons en place un système publicitaire conçu pour attirer des propriétaires ayant réellement un projet de menuiserie."
+          eyebrow="Le système"
+          title="Nous transformons votre offre en machine d'acquisition."
+          subtitle="Nous mettons en place un système publicitaire conçu pour attirer des personnes qui ont réellement un projet — et les amener jusqu'à vous."
         />
       </AnimatedSection>
 

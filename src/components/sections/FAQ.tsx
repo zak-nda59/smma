@@ -7,14 +7,14 @@ import { SectionHeading, SectionWrapper } from "@/components/ui/SectionHeading";
 
 const faqs = [
   {
-    question: "Est-ce que vous travaillez uniquement avec des menuisiers ?",
+    question: "Avec quels types d'entreprises travaillez-vous ?",
     answer:
-      "Oui. Nous sommes spécialisés exclusivement dans l'acquisition de clients pour les entreprises de menuiserie : pose de fenêtres, portes, agencement, rénovation de menuiseries, etc.",
+      "Nous accompagnons tout type d'entreprise : commerces, artisans, services, e-commerce, B2B, santé, immobilier, restauration… L'essentiel est d'avoir une offre claire et la volonté de générer plus de demandes.",
   },
   {
     question: "Quel budget publicitaire faut-il prévoir ?",
     answer:
-      "Le budget publicitaire dépend de votre zone géographique, de vos objectifs et de la concurrence locale. Nous le définissons ensemble lors du diagnostic initial, en fonction de votre activité.",
+      "Le budget publicitaire dépend de votre marché, de vos objectifs et de la concurrence. Nous le définissons ensemble lors du diagnostic. En général, nos clients investissent entre 500 € et 2 000 € par mois en publicité Meta Ads, en plus de nos honoraires de gestion.",
   },
   {
     question: "Est-ce que vous créez les publicités ?",
@@ -22,19 +22,19 @@ const faqs = [
       "Oui. Nous créons l'ensemble des éléments publicitaires : visuels, textes, messages et parcours de contact. Tout est adapté à votre activité et à votre image.",
   },
   {
-    question: "Est-ce que les prospects sont directement envoyés à mon entreprise ?",
+    question: "Est-ce que les prospects sont envoyés directement à mon entreprise ?",
     answer:
       "Oui. Les demandes générées par les campagnes vous parviennent directement. Vous restez en contact avec vos prospects, sans intermédiaire.",
   },
   {
     question: "Combien de temps faut-il pour lancer une campagne ?",
     answer:
-      "En général, comptez 1 à 2 semaines entre le diagnostic initial et le lancement des premières campagnes. Ce délai permet de bien analyser votre activité et de créer des publicités adaptées.",
+      "En général, comptez 1 à 2 semaines entre le diagnostic initial et le lancement des premières campagnes. Ce délai permet d'analyser votre activité et de créer des publicités adaptées.",
   },
   {
     question: "Est-ce que vous garantissez un nombre de clients ?",
     answer:
-      "Non. Nous ne promettons pas artificiellement un nombre de clients. Nous mettons en place, suivons et optimisons le système d'acquisition. Les résultats dépendent de nombreux facteurs : votre zone, votre offre, votre réactivité commerciale et le budget publicitaire investi.",
+      "Non. Nous ne promettons pas artificiellement un nombre de clients. Nous mettons en place, suivons et optimisons le système d'acquisition. Les résultats dépendent de nombreux facteurs : votre marché, votre offre, votre réactivité commerciale et le budget publicitaire investi.",
   },
 ];
 
@@ -44,7 +44,7 @@ export function FAQ() {
   return (
     <SectionWrapper id="faq" className="bg-white">
       <AnimatedSection>
-        <SectionHeading title="Questions fréquentes" />
+        <SectionHeading eyebrow="FAQ" title="Questions fréquentes" />
       </AnimatedSection>
 
       <AnimatedSection delay={0.1}>

@@ -6,11 +6,11 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="section-padding py-12 md:py-16 bg-foreground text-white">
+    <footer className="section-padding py-12 md:py-16 bg-ink text-white">
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10 md:gap-12">
           <div>
-            <Logo className="[&_span]:text-white" />
+            <Logo inverted />
             <p className="mt-4 text-sm text-white/60 leading-relaxed max-w-xs">
               {SITE.tagline}
             </p>
@@ -44,7 +44,7 @@ export function Footer() {
               {SITE.email}
             </a>
             <p className="mt-3 text-sm text-white/50">
-              Acquisition digitale pour menuisiers — France
+              Acquisition digitale pour les entreprises — France
             </p>
           </div>
         </div>
@@ -54,7 +54,7 @@ export function Footer() {
             © {currentYear} {SITE.name}. Tous droits réservés.
           </p>
           <p className="text-xs text-white/40">
-            Spécialiste acquisition — Entreprises de menuiserie
+            Plus de clients. Pas juste plus de likes.
           </p>
         </div>
       </div>

@@ -18,8 +18,9 @@ export function Contact() {
     <SectionWrapper id="contact">
       <AnimatedSection>
         <SectionHeading
+          eyebrow="Contact"
           title="Parlons de votre entreprise"
-          subtitle="Remplissez ce formulaire ou réservez directement un créneau pour un échange sans engagement."
+          subtitle="Remplissez ce formulaire ou réservez un créneau pour un échange sans engagement."
         />
       </AnimatedSection>
 
@@ -50,7 +51,7 @@ export function Contact() {
                     name="name"
                     required
                     className="w-full px-4 py-3 rounded-xl border border-border bg-card text-foreground placeholder:text-muted/60 focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent/40 transition-all"
-                    placeholder="Jean Dupont"
+                    placeholder="Alex Martin"
                   />
                 </div>
                 <div>
@@ -63,7 +64,7 @@ export function Contact() {
                     name="company"
                     required
                     className="w-full px-4 py-3 rounded-xl border border-border bg-card text-foreground placeholder:text-muted/60 focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent/40 transition-all"
-                    placeholder="Menuiserie Dupont"
+                    placeholder="Nom de votre entreprise"
                   />
                 </div>
               </div>
@@ -98,14 +99,14 @@ export function Contact() {
 
               <div>
                 <label htmlFor="message" className="block text-sm font-medium text-foreground mb-2">
-                  Votre activité & zone d&apos;intervention
+                  Votre activité
                 </label>
                 <textarea
                   id="message"
                   name="message"
                   rows={4}
                   className="w-full px-4 py-3 rounded-xl border border-border bg-card text-foreground placeholder:text-muted/60 focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent/40 transition-all resize-none"
-                  placeholder="Décrivez brièvement votre activité (fenêtres, portes, agencement...) et votre zone géographique."
+                  placeholder="Décrivez brièvement votre activité, votre offre et votre zone géographique."
                 />
               </div>
 

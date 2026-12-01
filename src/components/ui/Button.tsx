@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { type ReactNode } from "react";
 
-type ButtonVariant = "primary" | "secondary" | "outline" | "ghost";
+type ButtonVariant = "primary" | "secondary" | "outline" | "ghost" | "light";
 type ButtonSize = "sm" | "md" | "lg";
 
 interface ButtonProps {
@@ -21,6 +21,7 @@ const variantStyles: Record<ButtonVariant, string> = {
   outline:
     "border border-border bg-white text-foreground hover:border-foreground/20 hover:shadow-soft",
   ghost: "text-foreground hover:bg-foreground/5",
+  light: "bg-white text-foreground hover:bg-white/90 shadow-soft",
 };
 
 const sizeStyles: Record<ButtonSize, string> = {

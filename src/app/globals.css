@@ -22,7 +22,11 @@
   }
 
   .glass {
-    @apply bg-white/70 backdrop-blur-md border border-white/20;
+    @apply bg-white/75 backdrop-blur-md border border-white/40;
+  }
+
+  .glass-dark {
+    @apply bg-white/8 backdrop-blur-md border border-white/12;
   }
 
   .section-padding {

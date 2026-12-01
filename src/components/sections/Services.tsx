@@ -17,19 +17,19 @@ const services = [
     icon: Megaphone,
     title: "Meta Ads",
     description:
-      "Création et gestion de campagnes publicitaires Facebook & Instagram.",
+      "Création et gestion de campagnes publicitaires Facebook & Instagram orientées résultats.",
   },
   {
     icon: ImageIcon,
     title: "Création publicitaire",
     description:
-      "Création des visuels, textes et messages publicitaires adaptés à votre activité.",
+      "Visuels, textes et messages adaptés à votre offre, votre marché et vos clients cibles.",
   },
   {
     icon: Target,
     title: "Génération de leads",
     description:
-      "Nous mettons en place un parcours permettant aux prospects intéressés de vous contacter.",
+      "Un parcours clair pour que les personnes intéressées vous contactent facilement.",
   },
   {
     icon: BarChart3,
@@ -41,7 +41,7 @@ const services = [
     icon: Users,
     title: "Suivi des prospects",
     description:
-      "Organisation et suivi des demandes générées par les campagnes.",
+      "Organisation et suivi des demandes générées pour que rien ne se perde.",
   },
 ];
 
@@ -49,15 +49,15 @@ export function Services() {
   return (
     <SectionWrapper id="prestations">
       <AnimatedSection>
-        <SectionHeading title="Tout ce qu'il faut pour générer de nouveaux prospects." />
+        <SectionHeading
+          eyebrow="Services"
+          title="Tout ce qu'il faut pour générer de nouveaux prospects."
+        />
       </AnimatedSection>
 
       <StaggerContainer className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
-        {services.map((service, index) => (
-          <StaggerItem
-            key={service.title}
-            className={index === 4 ? "sm:col-span-2 lg:col-span-1" : ""}
-          >
+        {services.map((service) => (
+          <StaggerItem key={service.title}>
             <div className="group h-full p-6 md:p-8 rounded-2xl border border-border bg-card hover:border-accent/25 hover:shadow-card transition-all duration-300">
               <div className="w-12 h-12 rounded-xl bg-accent/8 flex items-center justify-center mb-5 group-hover:bg-accent/15 transition-colors duration-300">
                 <service.icon

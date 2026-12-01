@@ -1,4 +1,4 @@
-import { MapPin, Target, Wrench } from "lucide-react";
+import { Compass, MapPin, Target } from "lucide-react";
 import {
   AnimatedSection,
   StaggerContainer,
@@ -6,18 +6,23 @@ import {
 } from "@/components/ui/AnimatedSection";
 import { SectionHeading, SectionWrapper } from "@/components/ui/SectionHeading";
 
-const reasons = [
+const reasons: {
+  icon: typeof Compass;
+  title: string;
+  description: string;
+  highlight?: string;
+}[] = [
   {
-    icon: Wrench,
-    title: "Spécialisation",
+    icon: Compass,
+    title: "Clarté avant tout",
     description:
-      "Nous ne travaillons pas avec 50 secteurs différents. Notre approche est pensée pour les entreprises de menuiserie.",
+      "Pas de jargon inutile. Vous savez ce que nous faisons, pourquoi, et à quoi ça sert concrètement pour votre activité.",
   },
   {
     icon: MapPin,
-    title: "Approche locale",
+    title: "Approche sur-mesure",
     description:
-      "Les campagnes sont adaptées à votre zone géographique et à votre marché.",
+      "Chaque entreprise est différente. Les campagnes sont adaptées à votre offre, votre zone et votre client idéal.",
   },
   {
     icon: Target,
@@ -31,9 +36,12 @@ const reasons = [
 
 export function WhyUs() {
   return (
-    <SectionWrapper id="pourquoi">
+    <SectionWrapper id="pourquoi" className="bg-white">
       <AnimatedSection>
-        <SectionHeading title="Pourquoi travailler avec une agence spécialisée dans la menuiserie ?" />
+        <SectionHeading
+          eyebrow="Pourquoi Upward"
+          title="Une agence d'acquisition, pas une agence de réseaux sociaux."
+        />
       </AnimatedSection>
 
       <StaggerContainer className="grid md:grid-cols-3 gap-6 md:gap-8">

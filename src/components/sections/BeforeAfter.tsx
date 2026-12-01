@@ -22,14 +22,14 @@ const afterItems = [
 
 export function BeforeAfter() {
   return (
-    <SectionWrapper className="bg-white">
+    <SectionWrapper>
       <AnimatedSection>
-        <SectionHeading title="Avant / Après" align="center" />
+        <SectionHeading eyebrow="Avant / Après" title="Passer du hasard à un système." />
       </AnimatedSection>
 
       <StaggerContainer className="grid md:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto">
         <StaggerItem>
-          <div className="h-full p-8 md:p-10 rounded-2xl border border-border bg-background">
+          <div className="h-full p-8 md:p-10 rounded-2xl border border-border bg-white">
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-foreground/5 text-muted text-sm font-medium mb-8">
               Avant
             </div>

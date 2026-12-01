@@ -16,25 +16,25 @@ const problems = [
     icon: CalendarX,
     title: "Des périodes creuses",
     description:
-      "Des semaines sans nouvelles demandes, malgré un carnet de commandes qui se vide.",
+      "Des semaines sans nouvelles demandes, même quand votre offre est solide.",
   },
   {
     icon: Users,
     title: "Des prospects peu qualifiés",
     description:
-      "Des contacts qui ne correspondent pas à vos prestations ou à votre zone d'intervention.",
+      "Des contacts qui ne correspondent pas à votre offre, votre prix ou votre zone.",
   },
   {
     icon: MessageSquareOff,
     title: "Une dépendance au bouche-à-oreille",
     description:
-      "Votre activité repose sur les recommandations, sans flux régulier de nouveaux clients.",
+      "Votre croissance repose sur le hasard des recommandations, sans flux régulier.",
   },
   {
     icon: TrendingDown,
     title: "Des devis sans suite",
     description:
-      "Vous investissez du temps sur des devis qui ne se transforment pas en chantiers.",
+      "Vous consacrez du temps à des demandes qui ne se transforment pas en clients.",
   },
 ];
 
@@ -43,8 +43,9 @@ export function Problem() {
     <SectionWrapper className="bg-white">
       <AnimatedSection>
         <SectionHeading
+          eyebrow="Le vrai enjeu"
           title="Le problème n'est pas votre savoir-faire."
-          subtitle="Vous savez réaliser vos chantiers. Le vrai problème est souvent de générer régulièrement de nouvelles demandes de devis sans dépendre uniquement du bouche-à-oreille."
+          subtitle="Vous savez livrer. Le vrai défi est souvent de générer régulièrement de nouvelles demandes, sans dépendre uniquement du réseau ou du hasard."
         />
       </AnimatedSection>
 

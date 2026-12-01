@@ -18,7 +18,7 @@ export default function MentionsLegales() {
       </header>
 
       <main className="section-padding py-16">
-        <div className="max-w-3xl mx-auto prose prose-neutral">
+        <div className="max-w-3xl mx-auto">
           <h1 className="text-3xl font-semibold text-foreground mb-8">
             Mentions légales
           </h1>
@@ -40,9 +40,9 @@ export default function MentionsLegales() {
                 Hébergement
               </h2>
               <p>
-                Ce site est hébergé par Vercel Inc.
+                Ce site est hébergé par Cloudflare, Inc.
                 <br />
-                440 N Barranca Ave #4133, Covina, CA 91723, États-Unis
+                101 Townsend St, San Francisco, CA 94107, États-Unis
               </p>
             </section>
 

@@ -12,7 +12,8 @@ export function JsonLd() {
       "@type": "Country",
       name: "France",
     },
-    serviceType: "Acquisition de clients pour entreprises de menuiserie",
+    serviceType: "Acquisition de clients et publicité Meta Ads",
+    priceRange: "€€",
   };
 
   return (

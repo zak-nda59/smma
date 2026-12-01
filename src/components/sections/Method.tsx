@@ -10,25 +10,25 @@ const methodSteps = [
     number: "01",
     title: "Analyse",
     description:
-      "Nous analysons votre entreprise, votre zone d'intervention, vos prestations et votre clientèle.",
+      "Nous analysons votre entreprise, votre offre, votre marché et les clients que vous voulez vraiment attirer.",
   },
   {
     number: "02",
     title: "Création",
     description:
-      "Nous créons des publicités adaptées à votre activité et à votre marché local.",
+      "Nous créons des publicités adaptées à votre activité, votre positionnement et votre zone géographique.",
   },
   {
     number: "03",
     title: "Acquisition",
     description:
-      "Les campagnes sont diffusées auprès de personnes susceptibles d'avoir un projet de menuiserie.",
+      "Les campagnes sont diffusées auprès de personnes susceptibles d'avoir un besoin réel pour votre offre.",
   },
   {
     number: "04",
     title: "Optimisation",
     description:
-      "Nous suivons les performances et optimisons les campagnes pour améliorer la qualité des prospects.",
+      "Nous suivons les performances et optimisons en continu pour améliorer le volume et la qualité des prospects.",
   },
 ];
 
@@ -37,6 +37,7 @@ export function Method() {
     <SectionWrapper id="methode" className="bg-white">
       <AnimatedSection>
         <SectionHeading
+          eyebrow="Notre méthode"
           title="Une méthode simple. Un objectif : générer des opportunités."
         />
       </AnimatedSection>

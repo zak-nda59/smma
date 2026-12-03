@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowDown, CheckCircle2, TrendingUp, Zap } from "lucide-react";
 import { Button } from "@/components/ui/Button";
@@ -72,17 +71,7 @@ export function Hero() {
           </AnimatedSection>
 
           <AnimatedSection delay={0.2} className="relative">
-            <div className="relative aspect-[4/5] md:aspect-[5/6] lg:aspect-[4/5] rounded-2xl overflow-hidden shadow-float">
-              <Image
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&q=80"
-                alt="Bâtiment d'entreprise moderne — croissance et acquisition"
-                fill
-                priority
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink/50 via-ink/10 to-transparent" />
-            </div>
+            <div className="relative aspect-[4/5] md:aspect-[5/6] lg:aspect-[4/5] rounded-2xl overflow-hidden bg-gradient-to-br from-accent/15 via-accent/5 to-transparent border border-accent/10" />
 
             {floatingCards.map((card) => (
               <motion.div

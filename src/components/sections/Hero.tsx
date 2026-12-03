@@ -70,7 +70,7 @@ export function Hero() {
             </div>
           </AnimatedSection>
 
-          <AnimatedSection delay={0.2} className="relative">
+          <AnimatedSection delay={0.2} className="relative hidden lg:block">
             <div className="relative aspect-[4/5] md:aspect-[5/6] lg:aspect-[4/5] rounded-2xl overflow-hidden bg-gradient-to-br from-accent/15 via-accent/5 to-transparent border border-accent/10" />
 
             {floatingCards.map((card) => (
